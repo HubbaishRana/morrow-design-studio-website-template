@@ -1,0 +1,19 @@
+/*! Morrow · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./morrow.css";
+ * The pack colours become Tailwind colours (bg-morrow-accent, text-morrow-ink, border-morrow-accent/40 ...),
+ * and changing them here recolours every Morrow component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'morrow-accent': 'var(--morrow-accent)', 'morrow-ink': 'var(--morrow-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-morrow-accent: #3fd6a0;
+  --color-morrow-ink: #04261a;
+}
+
+@layer base {
+  :root {
+    --morrow-accent: var(--color-morrow-accent);
+    --morrow-ink: var(--color-morrow-ink);
+  }
+}
